@@ -13,8 +13,15 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 ```
-print()
+
+a=int(input())
+if a%2==0:
+    print("Even")
+else:
+    print("Odd")
 ```
 ## Output
+<img width="225" height="167" alt="image" src="https://github.com/user-attachments/assets/d11a9f61-0edc-4a29-8452-236469c6f856" />
 
 ## Result
+The code has been executed successfully.
